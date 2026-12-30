@@ -1,0 +1,14 @@
+skill-manifest-version: 1
+skill-id: f40b4db772fd4c7d63d632832f8879d57b47938a4d8f03c6d007a44138819a5d
+
+files:
+  02f5b54d90e97af112a6ed21f7fe675f74d36c45ea1f05cd4e3c2a4a554a96d9  SKILL.md
+  06af90c5fe36362497f3e6638b65f33fc386b20f5d9d9b7529d38e9800473671  references/EXAMPLE.md
+  542a18522b4ef57636e96f8cb85f5a4ac9a9e292782e6012f619a8566e0e6edb  references/INSTALLATION.md
+  21baece7fcafd5d86ddbaf6e93e002e9ba5df6a76dd7fde03e633210497185c9  references/component_name.md
+  dfd7a3f18e55be8e452d50c52eeef63aaadc243666d9c4553e2725036eff819f  references/icon_name.md
+  d8f51e0c3920acfb301c7ce732bb7489540ec213acb9aed95ff9b73aa8988eb1  references/precautions.md
+  2fbaa61c60fc8195ddf04fcae2d1ac2bd690c70056468601dcecffcba0428f0f  scripts/HOW_TO_USE.md
+  8e7f49fa5d48d58558cc3ec67fd43db651063e64b705324de6ff2f8895899038  scripts/icon.js
+  9bfe76d92edca3cd8e4a30c0408cf4d9774b1eb572d43cd791b7469a99df35e3  scripts/mtd-rag.js
+  c85c6913652c0ce20e21c71847c97365492c30d361373933640d610c7d7e8c9f  styles/base.md
