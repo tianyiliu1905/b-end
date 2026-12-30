@@ -112,7 +112,7 @@ function HomeFloatingButton() {
 function App() {
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || undefined}>
         <ScrollLockCleanup />
         <HomeFloatingButton />
         <GlobalThemeSwitcher />

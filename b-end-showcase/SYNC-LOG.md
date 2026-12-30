@@ -45,3 +45,12 @@
 
 （用户后续对数据通览页排版的修改点追加在这里）
 
+
+---
+
+## 外壳例外记录
+
+### 2026-12-30 — GitHub Pages 子路径部署适配
+
+- 变更：`vite.config.ts` 增加 `base: '/b-end/'`；`App.tsx` 的 `BrowserRouter` 按 `import.meta.env.BASE_URL` 设置 `basename`；`GeneratedExample.tsx` 的独立页链接与内嵌 iframe 改用 BASE_URL 前缀；`public/` 增加 `portfolio.html`、`portfolio.md`、`.nojekyll`；`package.json` 的 build 在构建后复制 `dist/index.html` → `dist/404.html`。
+- 理由：展示站托管在 `https://tianyiliu1905.github.io/b-end/` 子路径，需要 `base`、路由 basename 与 SPA 回退；不涉及业务模块、变体、Token 或生成规范，因此不写入 `b-end-page` 知识库。
